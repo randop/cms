@@ -5,7 +5,7 @@
 
 set -euo pipefail
 
-export MONGODBCDRIVER_VERSION="2.5.10"
+export MONGODBCDRIVER_VERSION="2.6.0"
 
 export MONGODBCDRIVER_DIR="/opt/mongo-c-driver/${MONGODBCDRIVER_VERSION}"
 export MONGODBCDRIVER_CURRENT="/opt/mongo-c-driver/current"
