@@ -5,7 +5,7 @@
 
 services:
   mongodb:
-    image: mongodb/mongodb-community-server:8.0-ubi8
+    image: mongodb/mongodb-community-server:8.0-ubi9-slim
     container_name: cms-mongodb
     network_mode: host
     ports:

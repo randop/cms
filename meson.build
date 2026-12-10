@@ -77,13 +77,13 @@ mongoc_dep = dependency(
     'mongoc2-static',
     static: true,
     required: true,
-    version: '>=2.6.0',
+    version: '>=2.6.1',
 )
 bson_dep = dependency(
     'bson2-static',
     static: true,
     required: true,
-    version: '>=2.6.0',
+    version: '>=2.6.1',
 )
 
 mongocxx_dep = dependency(
